@@ -1,0 +1,337 @@
+{
+  "account": {
+    "name": "",
+    "currency": "",
+    "type": "demo",
+    "broker": "",
+    "account": 0,
+    "digits": 2
+  },
+  "balance": {
+    "balance": 0,
+    "equity": 0,
+    "period": 10800,
+    "chart": [],
+    "table": {
+      "years": [],
+      "total": 0
+    }
+  },
+  "growth": {
+    "growth": 0,
+    "drawdown": 0,
+    "period": 10800,
+    "chart": [
+      [],
+      []
+    ],
+    "table": {
+      "years": [],
+      "total": 0
+    }
+  },
+  "dividend": {
+    "dividend": 0,
+    "correction": 0,
+    "credit": 0,
+    "period": 10800,
+    "chart": [],
+    "table": {
+      "years": [],
+      "total": 0
+    }
+  },
+  "summary": {
+    "gain": 0,
+    "activity": 0,
+    "deposit": [
+      0,
+      0
+    ],
+    "withdrawal": [
+      0,
+      0
+    ],
+    "dividend": 0,
+    "correction": 0,
+    "credit": 0
+  },
+  "summaryIndicators": {
+    "sharp_ratio": 0,
+    "profit_factor": 0,
+    "recovery_factor": 0,
+    "drawdown": 0,
+    "deposit_load": 0,
+    "trades_per_week": 0,
+    "hold_time": 0
+  },
+  "profitTotal": {
+    "profit": 0,
+    "profit_gross": 0,
+    "profit_dividend": 0,
+    "profit_swap": 0,
+    "loss": 0,
+    "loss_gross": 0,
+    "loss_commission": 0
+  },
+  "profitDaily": {
+    "chart": [
+      {
+        "x": 0,
+        "y": [
+          0,
+          0
+        ]
+      },
+      {
+        "x": 1,
+        "y": [
+          0,
+          0
+        ]
+      },
+      {
+        "x": 2,
+        "y": [
+          0,
+          0
+        ]
+      },
+      {
+        "x": 3,
+        "y": [
+          0,
+          0
+        ]
+      },
+      {
+        "x": 4,
+        "y": [
+          0,
+          0
+        ]
+      },
+      {
+        "x": 5,
+        "y": [
+          0,
+          0
+        ]
+      },
+      {
+        "x": 6,
+        "y": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "profitMoney": {
+    "period": 10800,
+    "profit": [],
+    "loss": [],
+    "table": {
+      "years": [],
+      "total": 0
+    }
+  },
+  "profitDeals": {
+    "period": 10800,
+    "profit": [],
+    "loss": [],
+    "table": {
+      "years": [],
+      "total": 0
+    }
+  },
+  "profitType": {
+    "robot": {
+      "x": 0,
+      "y": [
+        0,
+        0
+      ]
+    },
+    "manual": {
+      "x": 0,
+      "y": [
+        0,
+        0
+      ]
+    },
+    "signals": {
+      "x": 0,
+      "y": [
+        0,
+        0
+      ]
+    }
+  },
+  "longShort": {
+    "period": 10800,
+    "long": [],
+    "short": [],
+    "all": []
+  },
+  "longShortTotal": {
+    "long": 0,
+    "short": 0
+  },
+  "longShortDaily": {
+    "chart": [
+      {
+        "x": 0,
+        "y": [
+          0,
+          0
+        ]
+      },
+      {
+        "x": 1,
+        "y": [
+          0,
+          0
+        ]
+      },
+      {
+        "x": 2,
+        "y": [
+          0,
+          0
+        ]
+      },
+      {
+        "x": 3,
+        "y": [
+          0,
+          0
+        ]
+      },
+      {
+        "x": 4,
+        "y": [
+          0,
+          0
+        ]
+      },
+      {
+        "x": 5,
+        "y": [
+          0,
+          0
+        ]
+      },
+      {
+        "x": 6,
+        "y": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "longShortIndicators": {
+    "netto_pl": [
+      0,
+      0
+    ],
+    "average_pl": [
+      0,
+      0
+    ],
+    "average_pl_percent": [
+      0,
+      0
+    ],
+    "commissions": [
+      0,
+      0
+    ],
+    "average_profit": [
+      0,
+      0
+    ],
+    "average_profit_percent": [
+      0,
+      0
+    ],
+    "trades": [
+      0,
+      0
+    ],
+    "win_trades": [
+      0,
+      0
+    ]
+  },
+  "tradeTypeTotal": {
+    "robots": 0,
+    "manual": 0,
+    "signals": 0
+  },
+  "symbolMoney": {
+    "period": 10800,
+    "chart": []
+  },
+  "symbolDeals": {
+    "period": 10800,
+    "chart": []
+  },
+  "symbolIndicators": {
+    "profit_factor": [],
+    "netto_profit": [],
+    "fees": []
+  },
+  "symbolTypes": {
+    "type": []
+  },
+  "symbolsTotal": {
+    "total": []
+  },
+  "risksIndicators": {
+    "profit": [
+      0,
+      0
+    ],
+    "max_consecutive_trades": [
+      0,
+      0
+    ],
+    "max_consecutive_profit": [
+      0,
+      0
+    ]
+  },
+  "risksMfeMaePercent": {
+    "max_avg_profit_ratio": 0,
+    "max_avg_mfe_ratio": 0,
+    "min_avg_loss_ratio": 0,
+    "min_avg_mae_ratio": 0,
+    "period": 10800,
+    "chart": [
+      []
+    ]
+  },
+  "risksMfeMaeMoney": {
+    "max_avg_profit": 0,
+    "max_avg_mfe": 0,
+    "min_avg_loss": 0,
+    "min_avg_mae": 0,
+    "period": 10800,
+    "chart": [
+      []
+    ]
+  },
+  "drawdown": {
+    "drawdown": 0,
+    "deposit_load": 0,
+    "period": 10800,
+    "chart": [
+      [],
+      [],
+      [],
+      []
+    ]
+  }
+}
